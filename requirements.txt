@@ -1,0 +1,26 @@
+# Core stack (NumPy 2+)
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.11
+tqdm>=4.66
+
+# PyTorch (CUDA 12.1) — pull latest compatible stable wheels
+torch
+# torchvision
+# torchaudio
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# NLP
+transformers>=4.44
+datasets>=3.0.0
+sentencepiece>=0.1.99
+nltk>=3.9
+
+# Jupyter
+ipykernel>=6.29
+ipywidgets>=8.1
+jupyterlab_widgets>=3.0
+
+# Utils
+requests>=2.32
